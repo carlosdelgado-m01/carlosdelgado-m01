@@ -14,11 +14,11 @@ A real estate platform for South Florida. I built it and I operate it.
 - **CRM** with lead scoring
 - **AI features** in production through LLM APIs
 
-## In preparation
+## Open source
 
-### Listing Intelligence API
+### [Listing Intelligence API](https://github.com/carlosdelgado-m01/listing-intelligence-api)
 
-An API project built on synthetic data, with 220 tests. It is not published yet.
+A read only real estate API built on synthetic data, with 220 tests. API keys, rate limiting, signed cursor pagination, explainable deal scoring and OpenAPI 3.1.
 
 ## Stack
 
@@ -45,3 +45,4 @@ That experience shapes how I work today. It gives me product and operations judg
 ## Contact
 
 Email: [carlosdelgado.m199001@gmail.com](mailto:carlosdelgado.m199001@gmail.com)
+
