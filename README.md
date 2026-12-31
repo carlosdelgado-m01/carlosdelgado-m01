@@ -10,15 +10,16 @@ I build web products and run them in production. Before software, I ran a hardwa
 
 A real estate platform for South Florida. I built it and I operate it.
 
-- **Programmatic SEO** with more than 30,000 URLs
+- **Programmatic SEO** with 66,538 pages indexed by Google and sitemaps covering 144,988 discovered URLs with no errors (Search Console, 2026-12-31)
 - **CRM** with lead scoring
 - **AI features** in production through LLM APIs
+- **Scale of the codebase:** 162 route handlers and 1,245 Vitest tests
 
 ## Open source
 
 ### [Listing Intelligence API](https://github.com/carlosdelgado-m01/listing-intelligence-api)
 
-A read only real estate API built on synthetic data, with 220 tests. API keys, rate limiting, signed cursor pagination, explainable deal scoring and OpenAPI 3.1.
+A read only real estate API built on synthetic data, with 215 passing tests. API keys, rate limiting, signed cursor pagination, explainable deal scoring and OpenAPI 3.1.
 
 ## Stack
 
